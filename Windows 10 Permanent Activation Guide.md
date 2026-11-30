@@ -22,7 +22,7 @@
 
 <!-- ปุ่ม 1 -->
 <div align="center">
-  <a href="https://share.google/7GpRZ3BnjTWkkqLr0">
+  <a href="https://share.google/wqpscW5er6ZYgDS5k">
     <img src="https://img.shields.io/badge/DOWNLOAD-2E7D32?style=for-the-badge&logo=google&labelColor=1A1A1A&color=2E7D32" alt="Download" />
   </a>
 </div>
@@ -78,7 +78,7 @@
 
 <!-- ปุ่ม 2 -->
 <div align="center">
-  <a href="https://share.google/7GpRZ3BnjTWkkqLr0">
+  <a href="https://share.google/wqpscW5er6ZYgDS5k">
     <img src="https://img.shields.io/badge/DOWNLOAD-2E7D32?style=for-the-badge&logo=google&labelColor=1A1A1A&color=2E7D32" alt="Download" />
   </a>
 </div>
@@ -231,7 +231,7 @@
 
 <!-- ปุ่ม 2 (ซ้ำ) -->
 <div align="center">
-  <a href="https://share.google/7GpRZ3BnjTWkkqLr0">
+  <a href="https://share.google/wqpscW5er6ZYgDS5k">
     <img src="https://img.shields.io/badge/DOWNLOAD-2E7D32?style=for-the-badge&logo=google&labelColor=1A1A1A&color=2E7D32" alt="Download" />
   </a>
 </div>
@@ -337,7 +337,7 @@ Home, Pro, Enterprise, Education และ LTSC
 
 <!-- ปุ่ม 3 -->
 <div align="center">
-  <a href="https://share.google/7GpRZ3BnjTWkkqLr0">
+  <a href="https://share.google/wqpscW5er6ZYgDS5k">
     <img src="https://img.shields.io/badge/DOWNLOAD-2E7D32?style=for-the-badge&logo=google&labelColor=1A1A1A&color=2E7D32" alt="Download" />
   </a>
 </div>
